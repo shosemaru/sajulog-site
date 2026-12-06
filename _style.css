@@ -1,0 +1,25 @@
+:root{--void:#080A12;--night:#101324;--raise:#171B30;--star:#F2F3FA;--sub:#A8ADC6;--mute:#6B7191;--gold:#E8C66A;--hair:rgba(242,243,250,.14)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--void);color:var(--star);
+ font-family:"Hiragino Mincho ProN","Yu Mincho",serif;line-height:1.9;
+ -webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:64px 24px 96px}
+header{border-bottom:1px solid var(--hair);padding-bottom:28px;margin-bottom:40px}
+.mark{font-size:30px;letter-spacing:.02em;margin:0}
+.mark em{font-style:italic}
+.mark .ast{color:var(--gold);font-size:.7em;vertical-align:.4em}
+h1{font-size:23px;font-weight:400;margin:12px 0 4px}
+.date{color:var(--mute);font-size:13px;letter-spacing:.06em;margin:0}
+h2{font-size:18px;font-weight:400;margin:44px 0 10px;padding-left:12px;
+ border-left:2px solid var(--gold)}
+p,li{font-size:15.5px;color:var(--sub)}
+strong{color:var(--star);font-weight:400}
+ul{padding-left:20px}
+li{margin:6px 0}
+.card{background:var(--night);border:1px solid var(--hair);border-radius:14px;
+ padding:20px 24px;margin:20px 0}
+.card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}
+a{color:var(--gold)}
+footer{margin-top:72px;padding-top:24px;border-top:1px solid var(--hair);
+ color:var(--mute);font-size:13px}
+code{font-family:ui-monospace,monospace;font-size:13.5px;color:var(--star)}
